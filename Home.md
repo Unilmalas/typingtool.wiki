@@ -1,4 +1,4 @@
-Welcome to the typingtool wiki!
+# Welcome to the typingtool wiki!
 
 Simple responsive typing tool for customers associated with accounts.
 
