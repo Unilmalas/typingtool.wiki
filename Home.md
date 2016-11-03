@@ -1,0 +1,17 @@
+Welcome to the typingtool wiki!
+
+Simple responsive typing tool for customers associated with accounts.
+
+Objectives:
+* Single-page, responsive
+* Simple customer / account search with result lists to choose from
+* Questions and answer buttons (based on question/answer database, point value for question)
+* Questions answered for a customer are stored as a timestamped typing-event (to see type evolution)
+
+Technology: MEAN-stack
+
+Learned on this project:
+* a bit more Bootstrap: inner and outer loops with ng-repeat, ng-init
+* more complex Mongodb (linked docs, regex)
+* more powerful search: a simple search field with some logic behind it (e.g. account allows for both name and zip-input)
+* complex post with nested saves on Mongodb
