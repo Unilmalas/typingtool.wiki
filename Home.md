@@ -15,3 +15,9 @@ Learned on this project:
 * more complex Mongodb (linked docs, regex)
 * more powerful search: a simple search field with some logic behind it (e.g. account allows for both name and zip-input)
 * complex post with nested saves on Mongodb
+
+Accounts/Customer loads:
+* wipe db: db.[collection].remove({})
+* prepare .csv file (; to ,)
+* mongoimport --db typing --collection accts --type csv --headerline --file \...
+* 
