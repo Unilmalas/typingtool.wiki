@@ -23,4 +23,4 @@ Accounts/Customer loads:
 * mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv
 * match accts to cust and enrich cust with ObjectID
 * convert cust.csv to JSON (via csvtojson.html)
-* import cust.json to mongodb
+* import cust.json to mongodb: mongoimport  --db typing --collection custs --file \...
