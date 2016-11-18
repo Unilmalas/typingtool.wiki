@@ -20,7 +20,7 @@ Accounts/Customer loads:
 * >mongodb &
 * >mongo
 * use typing
-* wipe db: db.[collection].remove({})
+* wipe collection: db.[collection].remove({})
 * prepare .csv file (; to ,)
 * mongoimport --db typing --collection accts --type csv --headerline --file \...
 * mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv
