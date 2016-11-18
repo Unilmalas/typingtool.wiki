@@ -17,6 +17,9 @@ Learned on this project:
 * complex post with nested saves on Mongodb
 
 Accounts/Customer loads:
+* >mongodb &
+* >mongo
+* use typing
 * wipe db: db.[collection].remove({})
 * prepare .csv file (; to ,)
 * mongoimport --db typing --collection accts --type csv --headerline --file \...
