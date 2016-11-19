@@ -28,3 +28,5 @@ Accounts/Customer loads:
 * match accts to cust and enrich cust with ObjectID
 * convert cust.csv to JSON (via csvtojson.html)
 * import cust.json to mongodb: mongoimport  --db typing --collection custs --file \...
+
+Mongo regex: e.g. find some questions: db.quests.find({question: { $in: [/What./i]}})
