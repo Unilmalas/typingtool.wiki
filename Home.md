@@ -21,21 +21,20 @@ Accounts/Customer loads:
 * >mongo
 * use typing
 * show collections
-* wipe collection: db.[collection].remove({})
+* wipe collection: `db.[collection].remove({})`
 * prepare .csv file (; to ,)
-* mongoimport --db typing --collection accts --type csv --headerline --file \...
-* mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv
+* `mongoimport --db typing --collection accts --type csv --headerline --file \...`
+* `mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv`
 * match accts to cust and enrich cust with ObjectID
 * convert cust.csv to JSON (via csvtojson.html)
-* import cust.json to mongodb: mongoimport  --db typing --collection custs --file \...
+* import cust.json to mongodb: `mongoimport  --db typing --collection custs --file \...`
 
-Mongo regex: e.g. find some questions: db.quests.find({question: { $in: [/What./i]}})
+Mongo regex: e.g. find some questions: `db.quests.find({question: { $in: [/What./i]}})`
 Mongo insert questions:
-
 `db.quests.insertOne(
-   {
-      question: "What is the speed of...?",
-      points: [0, 1],
-      answers: ["I dont know that.", "European or...?", "24 mph"]
-   }
+  {
+    question: "What is the speed of...?",
+    points: [0, 1],
+    answers: ["I dont know that.", "European or...?", "24 mph"]
+  }
 )`
