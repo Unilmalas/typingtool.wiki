@@ -30,3 +30,11 @@ Accounts/Customer loads:
 * import cust.json to mongodb: mongoimport  --db typing --collection custs --file \...
 
 Mongo regex: e.g. find some questions: db.quests.find({question: { $in: [/What./i]}})
+Mongo insert questions:
+db.users.insertOne(
+   {
+      name: "sue",
+      age: 19,
+      status: "P"
+   }
+)
