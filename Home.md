@@ -31,10 +31,11 @@ Accounts/Customer loads:
 
 Mongo regex: e.g. find some questions: db.quests.find({question: { $in: [/What./i]}})
 Mongo insert questions:
-db.users.insertOne(
+
+'db.users.insertOne(
    {
       name: "sue",
       age: 19,
       status: "P"
    }
-)
+)'
