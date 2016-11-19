@@ -32,10 +32,10 @@ Accounts/Customer loads:
 Mongo regex: e.g. find some questions: db.quests.find({question: { $in: [/What./i]}})
 Mongo insert questions:
 
-´db.quests.insertOne(
+`db.quests.insertOne(
    {
       question: "What is the speed of...?",
       points: [0, 1],
       answers: ["I dont know that.", "European or...?", "24 mph"]
    }
-)´
+)`
