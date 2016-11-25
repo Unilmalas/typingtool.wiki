@@ -38,3 +38,10 @@ Mongo insert questions:
     answers: ["I dont know that.", "European or...?", "24 mph"]
   }
 )`
+
+Almost ready to deploy for test run. Full acct/cust db loaded (90 accounts, 600 customers), all looking good.
+
+Next steps:
+* add a module wrapper on top for different typings
+* user admin
+* quizz-module (could be done already as additional question, but would like to have this random)
