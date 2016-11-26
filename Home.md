@@ -28,6 +28,7 @@ Accounts/Customer loads:
 * match accts to cust and enrich cust with ObjectID
 * convert cust.csv to JSON (via csvtojson.html)
 * import cust.json to mongodb: `mongoimport  --db typing --collection custs --file \...`
+* update (to add fields): db.quests.update( {}, { $set: { module: "jak" }}, { upsert: false, multi: true })
 
 Mongo regex: e.g. find some questions: `db.quests.find({question: { $in: [/What./i]}})`
 Mongo insert questions:
