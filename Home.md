@@ -42,7 +42,10 @@ Mongo insert questions:
 
 Almost ready to deploy for test run. Full acct/cust db loaded (90 accounts, 600 customers), all looking good.
 
+Installs for user auth:
+* `$ npm install --save jwt-simple`
+* `$ npm install --save lodash`
+* `$ npm install --save bcrypt-nodejs`
+
 Next steps:
-* add a module wrapper on top for different typings
-* user admin
-* quizz-module (could be done already as additional question, but would like to have this random)
+* all done, deploy
