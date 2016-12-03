@@ -1,10 +1,8 @@
 # Setup nodemailer and config Gmail to send mail
 
-$ npm install nodemailer
+Step 1: $ npm install nodemailer
 
-register application with Google: 
-
-Register your Application at Google APIs Console
+Step 2: Register your Application at Google APIs Console
 XOAuth2 is similar with OAuth2, so you need to register your application to Google.
 Jump to Google APIs Console, then create a project if you don't have, and open "API Access" page.
 
