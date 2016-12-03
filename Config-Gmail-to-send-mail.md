@@ -20,9 +20,7 @@ Open the page from https://developers.google.com/oauthplayground, then click the
 
 Set your client ID & client secret that obtained on step2, and select "Access token location:" as "Authorization header w/ Bearer prefix". Then close it.
 
-And set up the scopes. Put "https://mail.google.com/" into the textbox below the service scope list.
-
-Then click [Authorize APIs] button.
+And set up the scopes. Put "https://mail.google.com/" into the textbox below the service scope list. Then click [Authorize APIs] button, then "allow". 
 
 Step4 : Obtain the "refresh token".
 After OAuth2.0 authorization, click [Exchange authorization code for tokens] button.
