@@ -48,4 +48,5 @@ Installs for user auth:
 * `$ npm install --save bcrypt-nodejs`
 
 Next steps:
-* all done, deploy
+* add a module wrapper to homepage
+* improved user registration: e-mail check
