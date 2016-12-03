@@ -28,3 +28,5 @@ You can get your refresh token.
 
 Step5 : Write down a snippet
 Finally, it's time to write a code with node.js.
+
+Note: got an EAUTH error when I did it first. Deleted project, redid it and it worked.
