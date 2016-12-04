@@ -49,4 +49,3 @@ Installs for user auth:
 
 Next steps:
 * add a module wrapper to homepage
-* improved user registration: e-mail check
