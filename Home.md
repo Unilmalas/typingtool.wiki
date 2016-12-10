@@ -47,5 +47,9 @@ Installs for user auth:
 * `$ npm install --save lodash`
 * `$ npm install --save bcrypt-nodejs`
 
+Added e-mail registration confirmation. Additional installs:
+* `$ npm install nodemailer`
+* `$ npm install xoauth2 --save`
+
 Next steps:
 * add a module wrapper to homepage
