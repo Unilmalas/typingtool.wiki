@@ -34,6 +34,8 @@ Mongo regex: e.g. find some questions: `db.quests.find({question: { $in: [/What.
 Mongo insert questions:
 `db.quests.insertOne(
   {
+    module: "jak",
+    type: "t",
     question: "What is the speed of...?",
     points: [0, 1],
     answers: ["I dont know that.", "European or...?", "24 mph"]
