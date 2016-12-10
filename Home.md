@@ -24,7 +24,7 @@ Accounts/Customer loads:
 * wipe collection: `db.[collection].remove({})`
 * prepare .csv file (; to ,)
 * `mongoimport --db typing --collection accts --type csv --headerline --file \...`
-* `mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv`
+* `mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv` (for Fedora: `$ mongoexport --db typing -c accts -f _id,name,zip --csv -o accts.csv`)
 * match accts to cust and enrich cust with ObjectID
 * convert cust.csv to JSON (via csvtojson.html)
 * import cust.json to mongodb: `mongoimport  --db typing --collection custs --file \...`
