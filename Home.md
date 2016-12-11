@@ -25,7 +25,7 @@ Accounts/Customer loads:
 * prepare .csv file (; to ,)
 * `mongoimport --db typing --collection accts --type csv --headerline --file \...`
 * `mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv` (for Fedora: `$ mongoexport --db typing -c accts -f _id,name,zip --csv -o accts.csv`)
-* match accts to cust and enrich cust with ObjectID
+* match accts to cust and enrich cust with ObjectID (on Fedora: has to be ObjectId and remove N/A-records, otherwise a BSON parsing error occurs)
 * convert cust.csv to JSON (via csvtojson.html)
 * import cust.json to mongodb: `mongoimport  --db typing --collection custs --file \...` (maybe add `--jsonArray`)
 * update (to add fields): db.quests.update( {}, { $set: { module: "jak" }}, { upsert: false, multi: true })
