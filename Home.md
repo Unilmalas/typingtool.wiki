@@ -30,8 +30,8 @@ Accounts/Customer loads:
 * import cust.json to mongodb: `mongoimport  --db typing --collection custs --file \...` (maybe add `--jsonArray`)
 * update (to add fields): `db.quests.update( {}, { $set: { module: "jak" }}, { upsert: false, multi: true })`(has to be done on accts too)
 
-Mongo regex: e.g. find some questions: `db.quests.find({question: { $in: [/What./i]}})`
-Mongo insert questions:
+* Mongo regex: e.g. find some questions: `db.quests.find({question: { $in: [/What./i]}})`
+* Mongo insert questions:
 `db.quests.insertOne(
   {
     module: "jak",
