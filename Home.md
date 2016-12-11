@@ -53,5 +53,4 @@ Added e-mail registration confirmation. Additional installs:
 * `$ npm install nodemailer`
 * `$ npm install xoauth2 --save`
 
-Next steps:
-* add a module wrapper to homepage
+Fully deployed, stopped dev for now.
