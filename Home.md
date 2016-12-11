@@ -37,7 +37,7 @@ Accounts/Customer loads:
     module: "jak",
     type: "t",
     question: "What is the speed of...?",
-    points: [0, 1],
+    points: [0, 1, 2],
     answers: ["I dont know that.", "European or...?", "24 mph"]
   }
 )`
