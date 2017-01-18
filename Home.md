@@ -21,7 +21,7 @@ Accounts/Customer loads:
 * >mongo
 * use typing
 * show collections
-* wipe collection: `db.[collection].remove({})`
+* clear all records from collection: `db.[collection].remove({})`
 * prepare .csv file (; to ,)
 * `mongoimport --db typing --collection accts --type csv --headerline --file \...`
 * `mongoexport --db typing -c accts -f _id,name,zip --type csv -o ...l\accts.csv` (for Fedora: `$ mongoexport --db typing -c accts -f _id,name,zip --csv -o accts.csv`)
