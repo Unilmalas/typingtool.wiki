@@ -29,6 +29,7 @@ Accounts/Customer loads:
 * convert cust.csv to JSON (via csvtojson.html) (careful here: Fedora requires import of ObjectID WITHOUT "", Win with "" - turn on oid in csvtojson.html for Win)
 * import cust.json to mongodb: `mongoimport  --db typing --collection custs --file \...` (maybe add `--jsonArray`), possibly add `--upsert` if updates are also required
 * update (to add fields): `db.quests.update( {}, { $set: { module: "jak" }}, { upsert: false, multi: true })`(has to be done on accts too)
+* update on admin user: `db.users.update( {username: "test"}, { $set: { admin: true }}, { upsert: false })`
 
 * Mongo regex: e.g. find some questions: `db.quests.find({question: { $in: [/What./i]}})`
 * Mongo insert questions:
